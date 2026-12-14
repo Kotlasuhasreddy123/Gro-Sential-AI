@@ -3,7 +3,7 @@ import requests
 from googleapiclient.discovery import build
 
 # --- Configuration ---
-YOUTUBE_API_KEY = "AIzaSyC6NZIqjevKieGLpiG5LWtLqipW-ZWAcow"  # Keep your key here
+YOUTUBE_API_KEY = ""  # Keep your key here
 OLLAMA_URL = "http://localhost:11434/api/generate"
 
 def get_youtube_links(ingredients):
